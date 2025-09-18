@@ -1,0 +1,2 @@
+E:/courses/khaled/flutter projects/news_app/android/app/.cxx/Debug/44501j62/x86/CMakeFiles/edit_cache.dir
+E:/courses/khaled/flutter projects/news_app/android/app/.cxx/Debug/44501j62/x86/CMakeFiles/rebuild_cache.dir
